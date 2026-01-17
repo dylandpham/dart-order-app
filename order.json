@@ -1,0 +1,37 @@
+[
+  {
+    "Item": "A1000",
+    "ItemName": "Iphone 15",
+    "Price": 1200.0,
+    "Currency": "USD",
+    "Quantity": 1
+  },
+  {
+    "Item": "A1001",
+    "ItemName": "Iphone 16",
+    "Price": 1500.0,
+    "Currency": "USD",
+    "Quantity": 1
+  },
+  {
+    "Item": "A1002",
+    "ItemName": "Iphone 14",
+    "Price": 1000.0,
+    "Currency": "USD",
+    "Quantity": 1
+  },
+  {
+    "Item": "A1003",
+    "ItemName": "Iphone 13",
+    "Price": 950.0,
+    "Currency": "USD",
+    "Quantity": 11
+  },
+  {
+    "Item": "A1004",
+    "ItemName": "AirPod Pro3",
+    "Price": 268.0,
+    "Currency": "USD",
+    "Quantity": 2
+  }
+]
